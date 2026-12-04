@@ -1,0 +1,20 @@
+{
+  "name": "wheel_stub",
+  "package": "wheel-stub",
+  "version": "1.0.0",
+  "title": "مكتبة wheel_stub — مكتبة wheel_stub للغة APL للغة APL",
+  "description": "مكتبة wheel_stub للغة APL. كلمات عربية للغة APL تلف حزمة wheel_stub.",
+  "entry": "wheel_stub_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "wheel-stub"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "wheel_stub"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-wheel_stub"
+}
