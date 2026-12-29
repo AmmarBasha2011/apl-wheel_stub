@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة wheel_stub للغة APL
 
 مكتبة wheel_stub للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `wheel_stub`.
